@@ -1,0 +1,13 @@
+- PPIG24-heinonen | Understanding APIs and the software that provides them - Analysis of programmers' API mental models used in programming tasks | Ava Heinonen | https://ppig.org/files/2024-PPIG-35th-heinonen.pdf
+- PPIG25-heinonen | Towards a Model of Library Use | Ava Heinonen | https://ppig.org/files/2025-PPIG-36th-heinonen.pdf
+- PPIG24-nzemeke | Exploring Teachers' Perspectives on Navigating Recursion Pedagogies | Jude Nzemeke; Marjahan Begum; Jo Wood | https://ppig.org/files/2024-PPIG-35th-nzemeke.pdf
+- PPIG25-lewis | Design opportunities for the psychology of programming after AI | Clayton Lewis | https://ppig.org/files/2025-PPIG-36th-lewis.pdf
+- PPIG24-cortinovis | Further Evaluations of a Didactic CPU Visual Simulator (CPUVSIM) | Renato Cortinovis; Tamer Mohamed Abdellatif; Devender Goyal; Luiz Fernando Capretz | https://ppig.org/files/2024-PPIG-35th-cortinovis.pdf
+- PPIG25-claxton | Mixed-Initiative Collaborative Workflow Support for Online Tasks | Sophie Claxton; Alan F. Blackwell | https://ppig.org/files/2025-PPIG-36th-claxton.pdf
+- PPIG24-jonsson | Craft Ethics - Aiming for Virtue in Programming with Generative AI | Martin Jonsson; Jakob Tholander | https://ppig.org/files/2024-PPIG-35th-jonsson.pdf
+- PPIG25-bobkowska | Analogy between Interdisciplinarians and Business Analysts in IT | Anna Bobkowska | https://ppig.org/files/2025-PPIG-36th-bobkowska.pdf
+- PPIG24-brazauskas | PUX Explorer: An Interactive Critique and Ideation Tool for Notation Designers | Justas Brazauskas; Alan Blackwell | https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf
+- PPIG25-dittrich | Purpose, Transparency and Challenge: Self-taught programming in adolescence | Jan Dittrich; Felienne Hermans | https://ppig.org/files/2025-PPIG-36th-dittrich.pdf
+- PPIG25-scholl | Students' Feedback Requests and Interactions with the SCRIPT Chatbot: Do They Get What They Ask For? | Andreas Scholl; Natalie Kiesler | https://ppig.org/files/2025-PPIG-36th-scholl.pdf
+- PPIG24-rey | Educational Tools for Probabilistic Machine Learning Curriculum in Schools | Josephine Rey; Alan Blackwell; Xinyue Li; Gemma Penson; Hong Ge; Helen Arnold | https://ppig.org/files/2024-PPIG-35th-rey.pdf
+- PPIG25-beckmann | Defeating Dragons in the Classroom: Role-playing Games for Teaching Communication and Decision Making Skills in Software Engineering | Tom Beckmann; Eva Krebs; Marcel Garus; Stefan Ramson; Robert Hirschfeld | https://ppig.org/files/2025-PPIG-36th-beckmann.pdf

@@ -1,0 +1,125 @@
+{
+ "PPIG24-beckmann": [
+  "Quantitative Evidence"
+ ],
+ "PPIG24-kuang": [
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PPIG24-sergeyuk": [
+  "Qualitative Evidence",
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PPIG24-jain": [
+  "Design Category (primary)"
+ ],
+ "PPIG24-lee": [
+  "Number of Empirical Pages"
+ ],
+ "PPIG24-cortinovis": [
+  "Design Category (primary)"
+ ],
+ "PPIG24-nzemeke": [
+  "Design Category (simple)",
+  "Design codes (set)"
+ ],
+ "PPIG24-mullen": [
+  "Design Category (simple)",
+  "Design codes (set)"
+ ],
+ "PPIG24-gomez": [
+  "Design Category (simple)",
+  "Design codes (set)"
+ ],
+ "PPIG24-jonsson": [
+  "Has Human Study",
+  "Qualitative Evidence",
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PPIG24-rey": [
+  "Design Category (primary)",
+  "Design Category (simple)"
+ ],
+ "PPIG24-rajan": [
+  "Number of Empirical Pages"
+ ],
+ "PPIG24-bexell": [
+  "Design codes (set)"
+ ],
+ "PPIG25-claxton": [
+  "Design codes (set)"
+ ],
+ "PPIG25-beckmann": [
+  "Number of Empirical Pages"
+ ],
+ "PPIG25-heinonen": [
+  "Design codes (set)"
+ ],
+ "PPIG25-dittrich": [
+  "Number of Empirical Pages"
+ ],
+ "PPIG25-millar": [
+  "Design Category (primary)"
+ ],
+ "PPIG25-sarkar": [
+  "Design Category (simple)",
+  "Number of Pages",
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PPIG25-lewis": [
+  "Design codes (set)"
+ ],
+ "PLAT24-purpose": [
+  "Number of Empirical Pages"
+ ],
+ "PLAT24-chai": [
+  "Number of Empirical Pages"
+ ],
+ "PLAT24-scientists": [
+  "Design Category (simple)",
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PLAT24-climate": [
+  "Quantitative Evidence",
+  "Number of Empirical Pages"
+ ],
+ "PLAT24-insertion": [
+  "Quantitative Evidence",
+  "Design Category (simple)",
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PLAT24-modules": [
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PLAT24-twoville": [
+  "Formal Description",
+  "Design codes (set)"
+ ],
+ "PLAT24-tsl": [
+  "Design codes (set)"
+ ],
+ "PLAT25-bloom": [
+  "Design codes (set)"
+ ],
+ "PLAT25-jupyterdsl": [
+  "Design Category (simple)",
+  "Design codes (set)"
+ ],
+ "PLAT25-bilingual": [
+  "Quantitative Evidence",
+  "Number of Empirical Pages",
+  "Design codes (set)"
+ ],
+ "PLAT25-chatbots": [
+  "Number of Empirical Pages"
+ ],
+ "PLAT25-rocq": [
+  "Quantitative Evidence"
+ ]
+}

@@ -1,0 +1,13 @@
+- PPIG24-cortinovis | Further Evaluations of a Didactic CPU Visual Simulator (CPUVSIM) | Renato Cortinovis; Tamer Mohamed Abdellatif; Devender Goyal; Luiz Fernando Capretz | https://ppig.org/files/2024-PPIG-35th-cortinovis.pdf
+- PPIG24-brazauskas | PUX Explorer: An Interactive Critique and Ideation Tool for Notation Designers | Justas Brazauskas; Alan Blackwell | https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf
+- PPIG24-sarkar | Intention is All You Need | Advait Sarkar | https://ppig.org/files/2024-PPIG-35th-sarkar.pdf
+- PPIG24-nzemeke | Exploring Teachers' Perspectives on Navigating Recursion Pedagogies | Jude Nzemeke; Marjahan Begum; Jo Wood | https://ppig.org/files/2024-PPIG-35th-nzemeke.pdf
+- PPIG24-kuang | Designing A Multi-modal IDE with Developers: An Exploratory Study on Next-generation Programming Tool Assistance | Peng Kuang; Emma Söderberg; Martin Höst | https://ppig.org/files/2024-PPIG-35th-kuang.pdf
+- PPIG25-heinonen | Towards a Model of Library Use | Ava Heinonen | https://ppig.org/files/2025-PPIG-36th-heinonen.pdf
+- PPIG24-jonsson | Craft Ethics - Aiming for Virtue in Programming with Generative AI | Martin Jonsson; Jakob Tholander | https://ppig.org/files/2024-PPIG-35th-jonsson.pdf
+- PPIG25-lewis | Design opportunities for the psychology of programming after AI | Clayton Lewis | https://ppig.org/files/2025-PPIG-36th-lewis.pdf
+- PPIG24-rajan | Ethical Integration in Computer Science Education: Leveraging Open Educational Resources and Generative Artificial Intelligence for Enhanced Learning | Ranjidha Rajan; Renato Cortinovis | https://ppig.org/files/2024-PPIG-35th-rajan.pdf
+- PPIG25-dittrich | Purpose, Transparency and Challenge: Self-taught programming in adolescence | Jan Dittrich; Felienne Hermans | https://ppig.org/files/2025-PPIG-36th-dittrich.pdf
+- PPIG24-lee | Predictability of identifier naming with Copilot: A case study for mixed-initiative programming tools | Michael Lee; Advait Sarkar; Alan Blackwell | https://ppig.org/files/2024-PPIG-35th-lee.pdf
+- PPIG24-bexell | How Do Developers Approach Their First Bug in an Unfamiliar Code Base? An Exploratory Study of Large Program Comprehension | Andreas Bexell; Emma Söderberg; Christofer Rydenfält; Sigrid Eldh | https://ppig.org/files/2024-PPIG-35th-bexell.pdf
+- PPIG24-mullen | Analysing Open Source Software to Better Understand Long Term Memory Structures in the Human Brain | Thomas Mullen | https://ppig.org/files/2024-PPIG-35th-mullen.pdf

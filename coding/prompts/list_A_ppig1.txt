@@ -1,0 +1,13 @@
+- PPIG24-bexell | How Do Developers Approach Their First Bug in an Unfamiliar Code Base? An Exploratory Study of Large Program Comprehension | Andreas Bexell; Emma Söderberg; Christofer Rydenfält; Sigrid Eldh | https://ppig.org/files/2024-PPIG-35th-bexell.pdf
+- PPIG25-millar | LUCY-learn: Visualising Image Classifiers for Education in Machine Learning | Isabel Millar; Alan F. Blackwell | https://ppig.org/files/2025-PPIG-36th-millar.pdf
+- PPIG24-beckmann | Ghost in The Paper: Player Reflex Testing with Computational Paper Prototypes | Tom Beckmann; Eva Krebs; Leonard Geier; Lukas Böhme; Stefan Ramson; Robert Hirschfeld | https://ppig.org/files/2024-PPIG-35th-beckmann.pdf
+- PPIG24-alebachew | Automatic Bias Detection in Source Code Review | Yoseph Berhanu Alebachew; Chris Brown | https://ppig.org/files/2024-PPIG-35th-alebachew.pdf
+- PPIG24-jain | For Modeling Programmers as Readers with Cognitive Literary Science | Rijul Jain | https://ppig.org/files/2024-PPIG-35th-jain.pdf
+- PPIG24-gomez | Designing a didactic model for programs and data structures | Federico Gómez; Sylvia da Rosa | https://ppig.org/files/2024-PPIG-35th-gomez.pdf
+- PPIG24-lee | Predictability of identifier naming with Copilot: A case study for mixed-initiative programming tools | Michael Lee; Advait Sarkar; Alan Blackwell | https://ppig.org/files/2024-PPIG-35th-lee.pdf
+- PPIG24-sarkar | Intention is All You Need | Advait Sarkar | https://ppig.org/files/2024-PPIG-35th-sarkar.pdf
+- PPIG24-kuang | Designing A Multi-modal IDE with Developers: An Exploratory Study on Next-generation Programming Tool Assistance | Peng Kuang; Emma Söderberg; Martin Höst | https://ppig.org/files/2024-PPIG-35th-kuang.pdf
+- PPIG24-mullen | Analysing Open Source Software to Better Understand Long Term Memory Structures in the Human Brain | Thomas Mullen | https://ppig.org/files/2024-PPIG-35th-mullen.pdf
+- PPIG25-sarkar | Vibe coding: programming through conversation with artificial intelligence | Advait Sarkar; Ian Drosos | https://ppig.org/files/2025-PPIG-36th-sarkar.pdf
+- PPIG24-rajan | Ethical Integration in Computer Science Education: Leveraging Open Educational Resources and Generative Artificial Intelligence for Enhanced Learning | Ranjidha Rajan; Renato Cortinovis | https://ppig.org/files/2024-PPIG-35th-rajan.pdf
+- PPIG24-sergeyuk | Assessing Consensus on Developers' Views on Code Readability | Agnia Sergeyuk; Olga Lvova; Sergey Titov; Anastasiia Serova; Farid Bagirov; Timofey Bryksin | https://ppig.org/files/2024-PPIG-35th-sergeyuk.pdf

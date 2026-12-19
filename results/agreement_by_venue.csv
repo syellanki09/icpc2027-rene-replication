@@ -1,0 +1,23 @@
+venue,field,kappa_or_r,raw_or_exact_pct,n
+PPIG,Has Human Study,0.898,96.2,26
+PPIG,Quantitative Evidence,0.923,96.2,26
+PPIG,Qualitative Evidence,0.805,92.3,26
+PPIG,Design Category (primary),0.805,84.6,26
+PPIG,Design Category (simple),0.581,80.8,26
+PPIG,Number of Pages,0.997,96.2,26
+PPIG,Number of Empirical Pages,0.988,69.2,26
+PPIG,Formal Description,1.000,100.0,26
+PPIG,Formal Reasoning,n/a,100.0,26
+PPIG,WWC (0/1/2),n/a,100.0,26
+PPIG,WWC (simple),n/a,100.0,26
+PLATEAU,Has Human Study,1.000,100.0,16
+PLATEAU,Quantitative Evidence,0.529,75.0,16
+PLATEAU,Qualitative Evidence,1.000,100.0,16
+PLATEAU,Design Category (primary),1.000,100.0,16
+PLATEAU,Design Category (simple),0.478,81.2,16
+PLATEAU,Number of Pages,1.000,100.0,16
+PLATEAU,Number of Empirical Pages,0.992,50.0,16
+PLATEAU,Formal Description,0.846,93.8,16
+PLATEAU,Formal Reasoning,1.000,100.0,16
+PLATEAU,WWC (0/1/2),1.000,100.0,16
+PLATEAU,WWC (simple),1.000,100.0,16
