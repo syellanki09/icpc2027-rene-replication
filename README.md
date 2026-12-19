@@ -1,7 +1,7 @@
 # Replication artifact: evidence in programming language workshops, PPIG and PLATEAU 2024-2025
 
 Artifact for "Revisiting the Empirical Foundations of Human-Factors Decisions in Programming Language
-Design: An AI-Assisted Replication Study" (S. K. Yellanki, ICPC 2027 ReNE track, submitted).
+Design: An AI-Assisted Replication Study" (S. K. Yellanki and N. K. Birudurath, ICPC 2027 ReNE track, submitted).
 It replicates Stefik et al., ICPC 2014 (DOI 10.1145/2597008.2597154) on 42 PPIG and PLATEAU papers
 from 2024 and 2025.
 
